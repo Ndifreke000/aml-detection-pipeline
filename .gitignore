@@ -1,0 +1,13 @@
+data/
+*.csv
+*.parquet
+.env
+*.json.key
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+target/
+dbt_packages/
+logs/
+.terraform/
+*.tfstate*
