@@ -4,6 +4,7 @@ from collections import Counter
 
 import make_sample
 import pytest
+
 from common import REPORTS, WAREHOUSE, connect
 
 pytestmark = pytest.mark.skipif(not WAREHOUSE.exists(), reason="run run_all.py on the sample first")

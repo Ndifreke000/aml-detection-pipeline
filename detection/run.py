@@ -11,10 +11,10 @@ from collections import Counter, defaultdict
 from datetime import timedelta
 
 import pandas as pd
-from patterns import detect
 
 import _path  # noqa: F401
 from common import REPORTS, connect, normal_days, split_days
+from patterns import detect
 
 
 def save(con, alerts):

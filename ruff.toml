@@ -2,5 +2,6 @@ line-length = 150
 exclude = [".venv", "data"]
 [lint]
 select = ["E", "F", "I", "B"]
+ignore = ["E501"]  # long lines of report text and SQL are easier to read whole
 [lint.isort]
 known-first-party = ["common", "_path", "patterns"]

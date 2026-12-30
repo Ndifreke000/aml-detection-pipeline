@@ -75,7 +75,7 @@ def main():
     sample = xgb.DMatrix(X["test"].iloc[order[:2000]], enable_categorical=True)
     why = booster.predict(sample, pred_contribs=True, iteration_range=(0, model.best_iteration + 1))[:, :-1]  # SHAP values
     names = np.array(features)
-    importance = sorted(zip(names.tolist(), np.abs(why).mean(axis=0).tolist()), key=lambda x: -x[1])
+    importance = sorted(zip(names.tolist(), np.abs(why).mean(axis=0).tolist(), strict=True), key=lambda x: -x[1])
 
     alerts = frames["test"].iloc[order[:1000]][["txn_id", "txn_ts", "sender_id", "receiver_id", "amount_usd", "payment_format", "is_laundering"]].copy()
     alerts.insert(0, "rank", range(1, len(alerts) + 1))

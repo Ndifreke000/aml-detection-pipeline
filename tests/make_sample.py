@@ -50,7 +50,7 @@ def build(seed=7, normal=12000, accounts=1500, days=10):
                 pay(later(when, 60), a, people[0], amount * rnd.uniform(.8, 1.2), "ACH", 1)
         elif kind == "cycle":
             ring = people[:rnd.randint(4, 7)]
-            for a, b in zip(ring, ring[1:] + ring[:1]):
+            for a, b in zip(ring, ring[1:] + ring[:1], strict=True):
                 when, amount = later(when, 10), amount * rnd.uniform(.93, .99)
                 pay(when, a, b, amount, "ACH", 1)
         else:
