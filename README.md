@@ -1,4 +1,4 @@
-# Money Trail: finding money laundering in 5 million payments
+# AML Detection Pipeline: finding money laundering in 5 million payments
 
 A data pipeline that loads bank payments day by day, checks them, builds a warehouse, and points to the payments that look like money laundering, with reasons a person can check.
 
@@ -45,8 +45,8 @@ CSV ─▶ one file per day ─▶ loader ─▶ DuckDB warehouse, built and tes
 You need Python 3.12 and about 3 GB of free disk space. The download is 476 MB.
 
 ```bash
-git clone https://github.com/Ndifreke000/money-trail.git
-cd money-trail
+git clone https://github.com/Ndifreke000/aml-detection-pipeline.git
+cd aml-detection-pipeline
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 bash ingestion/download.sh
