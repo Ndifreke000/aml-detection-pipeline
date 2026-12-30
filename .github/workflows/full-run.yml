@@ -1,9 +1,6 @@
 name: full run
-# Downloads the IBM data and runs everything on it. Started by hand, or by a push to the build branch.
-on:
-  workflow_dispatch:
-  push:
-    branches: [build]
+# Downloads the IBM data and runs everything on it. Started by hand.
+on: workflow_dispatch
 permissions:
   contents: read
 jobs:

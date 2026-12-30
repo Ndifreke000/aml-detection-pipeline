@@ -1,0 +1,91 @@
+{
+ "laundering_payments": 5177,
+ "by_typology": {
+  "cycle": {
+   "alerts": 16,
+   "right": 16,
+   "payments_flagged": 93,
+   "laundering_caught": 93
+  },
+  "fan_in": {
+   "alerts": 413,
+   "right": 53,
+   "payments_flagged": 5341,
+   "laundering_caught": 593
+  },
+  "fan_out": {
+   "alerts": 60,
+   "right": 59,
+   "payments_flagged": 618,
+   "laundering_caught": 601
+  },
+  "scatter_gather": {
+   "alerts": 21,
+   "right": 21,
+   "payments_flagged": 286,
+   "laundering_caught": 286
+  }
+ },
+ "laundering_caught": 1328,
+ "ibm_attempts": {
+  "bipartite": {
+   "attempts": 49,
+   "found": 0
+  },
+  "cycle": {
+   "attempts": 54,
+   "found": 14
+  },
+  "fan_in": {
+   "attempts": 40,
+   "found": 17
+  },
+  "fan_out": {
+   "attempts": 48,
+   "found": 21
+  },
+  "gather_scatter": {
+   "attempts": 51,
+   "found": 19
+  },
+  "random": {
+   "attempts": 41,
+   "found": 1
+  },
+  "scatter_gather": {
+   "attempts": 44,
+   "found": 23
+  },
+  "stack": {
+   "attempts": 43,
+   "found": 1
+  }
+ },
+ "unseen_from": "2022-09-07",
+ "unseen": {
+  "cycle": {
+   "alerts": 9,
+   "right": 9,
+   "payments_flagged": 47,
+   "laundering_caught": 47
+  },
+  "fan_in": {
+   "alerts": 170,
+   "right": 31,
+   "payments_flagged": 2200,
+   "laundering_caught": 329
+  },
+  "fan_out": {
+   "alerts": 40,
+   "right": 40,
+   "payments_flagged": 415,
+   "laundering_caught": 406
+  },
+  "scatter_gather": {
+   "alerts": 13,
+   "right": 13,
+   "payments_flagged": 192,
+   "laundering_caught": 192
+  }
+ }
+}
