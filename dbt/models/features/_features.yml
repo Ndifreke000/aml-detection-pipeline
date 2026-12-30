@@ -1,0 +1,7 @@
+version: 2
+models:
+  - name: ftr_transactions
+    description: Model inputs. Nothing here uses the payment's future or its label.
+    columns:
+      - name: txn_id
+        data_tests: [unique, not_null]

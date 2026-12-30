@@ -1,0 +1,22 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: transactions
+        columns:
+          - name: txn_id
+            data_tests: [unique, not_null]
+      - name: load_runs
+      - name: rejects
+models:
+  - name: stg_transactions
+    description: Payments without the laundering label.
+    columns:
+      - name: txn_id
+        data_tests: [unique, not_null]
+  - name: stg_labels
+    description: The answer key, kept apart from everything else.
+    columns:
+      - name: txn_id
+        data_tests: [unique, not_null]

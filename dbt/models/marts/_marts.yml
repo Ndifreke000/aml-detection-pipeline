@@ -1,0 +1,45 @@
+version: 2
+models:
+  - name: fct_transactions
+    description: Every payment, in its own currency and in US dollars.
+    columns:
+      - name: txn_id
+        data_tests: [unique, not_null]
+      - name: sender_id
+        data_tests:
+          - relationships: {arguments: {to: ref('dim_account'), field: account_id}}
+      - name: receiver_id
+        data_tests:
+          - relationships: {arguments: {to: ref('dim_account'), field: account_id}}
+      - name: payment_currency
+        data_tests:
+          - relationships: {arguments: {to: ref('dim_currency'), field: currency}}
+      - name: txn_date
+        data_tests:
+          - relationships: {arguments: {to: ref('dim_date'), field: date_day}}
+      - name: payment_format
+        data_tests:
+          - accepted_values: {arguments: {values: [ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire]}}
+      - name: amount_usd
+        data_tests: [not_null]
+  - name: dim_account
+    columns:
+      - name: account_id
+        data_tests: [unique, not_null]
+      - name: bank_id
+        data_tests:
+          - relationships: {arguments: {to: ref('dim_bank'), field: bank_id}}
+  - name: dim_bank
+    columns:
+      - name: bank_id
+        data_tests: [unique, not_null]
+  - name: dim_currency
+    columns:
+      - name: currency
+        data_tests: [unique, not_null]
+      - name: usd_per_unit
+        data_tests: [not_null]
+  - name: dim_date
+    columns:
+      - name: date_day
+        data_tests: [unique, not_null]
